@@ -262,6 +262,4 @@ Log in using that account to access the Admin Dashboard.
 **Mangamuri Sai Sowmya**
 
 
-⭐ If you find this project useful, feel free to explore the repository and provide feedback.
 
-**Thank you for visiting my Airline Reservation System project!**
