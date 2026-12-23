@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Booking Confirmation</title>
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+    <div class="card p-4 text-center">
+
+        <h2 class="text-success">
+            Payment Successful!
+        </h2>
+
+        <h4>Your Flight Booking is Confirmed</h4>
+
+        <p>
+            PNR:
+            <span th:text="${booking.pnr}"></span>
+        </p>
+
+        <p>
+            Passenger:
+            <span th:text="${booking.passengerName}"></span>
+        </p>
+
+        <p>
+            Amount Paid: ₹
+            <span th:text="${booking.amount}"></span>
+        </p>
+
+        <p>
+            Status:
+            <span th:text="${booking.status}"></span>
+        </p>
+
+        <a href="/flights" class="btn btn-primary">
+            Back to Flights
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
